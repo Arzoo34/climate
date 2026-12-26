@@ -1,0 +1,21 @@
+# Core scientific Python tools
+numpy
+pandas
+scipy
+
+# ERA5 / NetCDF data handling
+xarray
+netCDF4
+dask
+bottleneck
+
+# Plotting and maps
+matplotlib
+cartopy
+
+# Copernicus Climate Data Store API (for downloading ERA5)
+cdsapi
+
+# Optional notebook support (useful outside Google Colab)
+jupyterlab
+ipykernel
